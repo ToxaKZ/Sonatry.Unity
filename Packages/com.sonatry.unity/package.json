@@ -1,0 +1,14 @@
+{
+  "name": "com.sonatry.unity",
+  "version": "0.2.0-alpha.1",
+  "displayName": "Sonatry Speech",
+  "description": "Capture microphone audio in Unity and receive final transcripts from a local Sonatry.Core worker.",
+  "unity": "6000.3",
+  "license": "MIT",
+  "author": { "name": "Anton Zorya" },
+  "documentationUrl": "https://github.com/ToxaKZ/Sonatry.Unity#readme",
+  "dependencies": {
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0"
+  }
+}
