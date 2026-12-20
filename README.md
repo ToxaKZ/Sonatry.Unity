@@ -6,6 +6,10 @@ Give a Unity scene a push-to-talk microphone. The `SonatrySpeech` component send
 
 **Tested target** is Unity 6000.3.29f1, Mono, macOS ARM64. The current worker runs Parakeet TDT v3 int8 with a Russian profile. It accepts up to 20 seconds of audio per utterance. It doesn't require Sonatry.Net, a server or an API key.
 
+The [worker](worker/src/main.rs) links the Core, segmentation and Parakeet crates
+[directly in Cargo](worker/Cargo.toml). Unity handles microphone access and
+sends audio to the worker. Subscribe to the transcript in C# to add your own commands.
+
 ## Install from source
 
 Start with two sibling checkouts and a Unity project. Install rustup with Rust 1.100.0 and the Xcode Command Line Tools.
